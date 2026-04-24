@@ -1,0 +1,19 @@
+{
+  "name": "comext-analysis-deck",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "slidev --open",
+    "build": "slidev build",
+    "export": "slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "latest",
+    "@slidev/theme-default": "latest",
+    "slidev-theme-neversink": "latest",
+    "@iconify-json/mdi": "latest",
+    "chart.js": "latest",
+    "vue-chartjs": "latest",
+    "vue": "latest"
+  }
+}
